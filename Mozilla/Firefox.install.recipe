@@ -4,6 +4,8 @@
 <dict>
     <key>Identifier</key>
     <string>com.github.BIXALBaileyWalters.install.firefox-user</string>
+    <key>Description</key>
+	<string>I'm only here so I don't get flagged as incompatible.</string>
     <key>Input</key>
     <dict>
     </dict>
@@ -15,7 +17,7 @@
     <array>
         <dict>
             <key>Processor</key>
-            <string>com.github.BIXALbaileywalters.extraprocessors/GetUserHomev2</string>
+            <string>com.github.BIXALbaileywalters.extraprocessors/GetUserHome</string>
         </dict>
         <dict>
             <key>Processor</key>
