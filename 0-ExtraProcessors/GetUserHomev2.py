@@ -35,7 +35,7 @@ class GetUserHomev2(Processor):
     def main(self):
         """Main process."""
         try:
-            current_user = subprocess.run(['scutil'], input='show State:/Users/ConsoleUser', capture_output=true, text=True)
+            current_user = subprocess.run(['scutil'], input='show State:/Users/ConsoleUser', capture_output=True, text=True)
             current_user = current_user.stdout.splitlines()
             current_user = [string for string in current_user if string.startswith("  Name")]
             current_user = current_user[0].replace("  Name : ","")
